@@ -1,0 +1,7 @@
+print(true and false)
+print(true or false)
+print(not true)
+print(2 or 5 and 7)
+print(4 or 0 and 12)
+print((10 and 30) or (5 and(7 or 8)))
+print((30 or 45) and (6 or (9 and 11)))
